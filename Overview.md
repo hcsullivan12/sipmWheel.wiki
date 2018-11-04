@@ -9,12 +9,12 @@ You will need to have ROOT installed and loaded such that the CMAKE files know a
 If you encounter the need for additional dependencies, the code should throw an error guiding you to the package you need.
 
 Now you can clone the repository with the commands
-`cd /whatever/directory/you/want/to/install
-git clone https://github.com/hcsullivan12/sipmWheel.git
-cd sipmWheel
-mkdir build
-cd build
-cmake ..`
+`cd /whatever/directory/you/want/to/install`
+`git clone https://github.com/hcsullivan12/sipmWheel.git`
+`cd sipmWheel`
+`mkdir build`
+`cd build`
+`cmake ..`
 
 
 
