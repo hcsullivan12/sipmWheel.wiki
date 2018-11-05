@@ -25,5 +25,11 @@ Now you can clone the repository with the commands
 
 
 # **Structuring you data folders**
+You will point your configuration files to where your data resides. Right now, the waveform analysis is based on waveform text files written from a Teledyne Lecroy oscilloscope. Each data run is expected to have "N" SiPM's taking data simultaneously (where "N" is some even number of SiPM's)
+
+Within each SiPM folder is expected to be a bias voltage folder which matches the biases you list in your configuration file (under "nBiases" and "biases")
+
+Hopefully the image below helps you see the data structure
+
 
 # **Running over some example data**
