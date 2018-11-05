@@ -22,7 +22,7 @@ Now you can clone the repository with the commands
 
 `cmake ..`
 
-
+`make`
 
 # **Structuring you data folders**
 You will point your configuration files to where your data resides. Right now, the waveform analysis is based on waveform text files written from a Teledyne Lecroy oscilloscope. Each data run is expected to have "N" SiPM's taking data simultaneously (where "N" is some even number of SiPM's)
