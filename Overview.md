@@ -13,13 +13,13 @@ Now you can clone the repository with the commands
 
 `git clone https://github.com/hcsullivan12/sipmWheel.git`
 
-`cd sipmWheel`
+cd sipmWheel
 
-`mkdir build`
+mkdir build
 
-`cd build`
+cd build
 
-`cmake ..`
+cmake ..`
 
 
 
