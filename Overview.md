@@ -30,6 +30,6 @@ You will point your configuration files to where your data resides. Right now, t
 Within each SiPM folder is expected to be a bias voltage folder which matches the biases you list in your configuration file (under "nBiases" and "biases")
 
 Hopefully the image below helps you see the data structure
-
+![SiPMWheel Data Structure](https://github.com/hcsullivan12/sipmWheel/blob/master/notes/siPMWheelData.png)
 
 # **Running over some example data**
