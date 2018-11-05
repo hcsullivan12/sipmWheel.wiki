@@ -11,7 +11,7 @@ If you encounter the need for additional dependencies, the code should throw an 
 Now you can clone the repository with the commands
 `cd /whatever/directory/you/want/to/install
 
-git clone https://github.com/hcsullivan12/sipmWheel.git`
+git clone https://github.com/hcsullivan12/sipmWheel.git
 
 cd sipmWheel
 
